@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Arrow Function Ödevi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>JavaScript Arrow Function Ödevi</h1>
+
+  <div class="soru">
+    <h2>1. Döviz Hesaplama</h2>
+    <input type="number" id="s1-tl" placeholder="Para (TL)">
+    <input type="number" id="s1-kur" placeholder="Dolar kuru (TL)">
+    <button onclick="soru1()">Hesapla</button>
+    <p id="sonuc1"></p>
+  </div>
+
+  <div class="soru">
+    <h2>2. KDV'li Fiyat Hesaplama</h2>
+    <input type="number" id="s2-fiyat" placeholder="Ürün fiyatı (TL)">
+    <input type="number" id="s2-kdv" placeholder="KDV oranı (%)">
+    <button onclick="soru2()">Hesapla</button>
+    <p id="sonuc2"></p>
+  </div>
+
+  <div class="soru">
+    <h2>3. İndirimli Fiyat Hesaplama</h2>
+    <input type="number" id="s3-fiyat" placeholder="Ürün fiyatı (TL)">
+    <input type="number" id="s3-indirim" placeholder="İndirim oranı (%)">
+    <button onclick="soru3()">Hesapla</button>
+    <p id="sonuc3"></p>
+  </div>
+
+  <div class="soru">
+    <h2>4. Yakıt Maliyeti Hesaplama</h2>
+    <input type="number" id="s4-mesafe" placeholder="Mesafe (km)">
+    <input type="number" id="s4-tuketim" placeholder="100 km'de tüketim (lt)">
+    <input type="number" id="s4-fiyat" placeholder="Yakıt litre fiyatı (TL)">
+    <button onclick="soru4()">Hesapla</button>
+    <p id="sonuc4"></p>
+  </div>
+
+  <div class="soru">
+    <h2>5. Elektrik Faturası Hesaplama</h2>
+    <input type="number" id="s5-kwh" placeholder="Tüketim (kWh)">
+    <input type="number" id="s5-ucret" placeholder="1 kWh ücreti (TL)">
+    <button onclick="soru5()">Hesapla</button>
+    <p id="sonuc5"></p>
+  </div>
+
+  <div class="soru">
+    <h2>6. Kargo Ücreti Hesaplama</h2>
+    <input type="number" id="s6-sepet" placeholder="Sepet tutarı (TL)">
+    <button onclick="soru6()">Hesapla</button>
+    <p id="sonuc6"></p>
+  </div>
+
+  <div class="soru">
+    <h2>7. Otopark Ücreti Hesaplama</h2>
+    <input type="number" id="s7-saat" placeholder="Kalınan süre (saat)">
+    <button onclick="soru7()">Hesapla</button>
+    <p id="sonuc7"></p>
+  </div>
+
+  <div class="soru">
+    <h2>8. İnternet Paketi Kullanım Kontrolü</h2>
+    <input type="number" id="s8-paket" placeholder="Aylık paket (GB)">
+    <input type="number" id="s8-kullanilan" placeholder="Kullanılan (GB)">
+    <button onclick="soru8()">Kontrol Et</button>
+    <p id="sonuc8"></p>
+  </div>
+
+  <div class="soru">
+    <h2>9. Taksi Ücreti Hesaplama</h2>
+    <input type="number" id="s9-mesafe" placeholder="Mesafe (km)">
+    <button onclick="soru9()">Hesapla</button>
+    <p id="sonuc9"></p>
+  </div>
+
+  <div class="soru">
+    <h2>10. Restoran Hesap Paylaştırma</h2>
+    <input type="number" id="s10-hesap" placeholder="Hesap tutarı (TL)">
+    <input type="number" id="s10-bahsis" placeholder="Bahşiş oranı (%)">
+    <input type="number" id="s10-kisi" placeholder="Kişi sayısı">
+    <button onclick="soru10()">Hesapla</button>
+    <p id="sonuc10"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
